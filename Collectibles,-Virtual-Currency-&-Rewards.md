@@ -9,5 +9,6 @@
 |![Tickets](http://fr.gl/static/img/ticket.png)| Tickets | Most songs require tickets to enter. They recharge automatically over time, or you can refill your stash for glee coins. |
 |![Performer XP](http://fr.gl/static/img/boostC.png)| Performer XP | A particular performer collects xp when they successfully perform and receive “Likes”, or via boost cards |
 |![Stars](http://fr.gl/static/img/star.png)| Stars | Gain stars by successfully completing performances. Collecting enough stars will unlock competition songs |
+| | Likes | Score high during your [[performances|Performances]] to get "Likes". They will boost the XP of the performers in your lineup.|
 | | Event points | Collect as many event points as possible during events to win prizes. You can get event points from every song, but the most come from the event song itself. |
 | | Profile icons | Collect new and rare icons you can use to customize your profile. |
