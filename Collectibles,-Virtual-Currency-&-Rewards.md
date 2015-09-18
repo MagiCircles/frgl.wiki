@@ -1,14 +1,14 @@
 |   |           |         |
 |---|---------- | --------|
-|![Glee Coins](http://fr.gl/static/img/glee.png)| Glee Coins | This is premium currency. Use these to recruit new performers or refill your tickets. If you run out, you can purchase more in-game.
-|![Story Tokens](http://fr.gl/static/img/token.png)| Story Tokens | Use story tokens to ‘Try Your Luck’ in recruitment. |
-|![Story Cards](http://fr.gl/static/img/card.png)| Story cards | See the story card section for more details. |
-|![Hall Passes](http://fr.gl/static/img/pass.png)| Hall Passes | Collect enough of these and you can get a ‘guaranteed superstar’ in recruitment. |
-|![Premium chance coupons](http://fr.gl/static/img/coupon.png)| Premium chance coupons | Good for one free Premium Chance in recruitment! |
-|![Event tokens](http://fr.gl/static/img/eventtoken.png)| Event tokens | During an event, unique event tokens will fall while performing songs. catch and use them to enter the event song! |
-|![Tickets](http://fr.gl/static/img/ticket.png)| Tickets | Most songs require tickets to enter. They recharge automatically over time, or you can refill your stash for glee coins. |
-|![Performer XP](http://fr.gl/static/img/boostC.png)| Performer XP | A particular performer collects xp when they successfully perform and receive “Likes”, or via boost cards |
-|![Stars](http://fr.gl/static/img/star.png)| Stars | Gain stars by successfully completing performances. Collecting enough stars will unlock competition songs |
-| | Likes | Score high during your [[performances|Performances]] to get "Likes". They will boost the XP of the performers in your lineup.|
-| | Event points | Collect as many event points as possible during events to win prizes. You can get event points from every song, but the most come from the event song itself. |
-| | Profile icons | Collect new and rare icons you can use to customize your profile. |
+|![Glee Coins](http://fr.gl/static/img/glee.png)| **Glee Coins** | This is premium currency. Use these to [[recruit|Recruiting]] new [[performers|Performers]] or refill your tickets. If you run out, you can purchase more in-game.|
+|![Story Tokens](http://fr.gl/static/img/token.png)| **Story Tokens** | Use story tokens to ["Try Your Luck"](https://github.com/SchoolIdolTomodachi/frgl/wiki/Recruiting#try-your-luck) in [[recruitment|Recruiting]]. |
+|![Story Cards](http://fr.gl/static/img/card.png)| **Story cards** | See [[Story cards|Story Cards]] for more details. |
+|![Hall Passes](http://fr.gl/static/img/pass.png)| **Hall Passes** | Collect enough of these to get a [guaranteed superstar](https://github.com/SchoolIdolTomodachi/frgl/wiki/Recruiting#guaranteed-superstar) in [[recruitment|Recruitment]]. |
+|![Premium chance coupons](http://fr.gl/static/img/coupon.png)| **Premium chance coupons** | Good for one free [Premium Chance](https://github.com/SchoolIdolTomodachi/frgl/wiki/Recruiting#premium-chance) in [[recruitment|Recruitment]]. |
+|![Event tokens](http://fr.gl/static/img/eventtoken.png)| **Event tokens** | During an [[event|Events]], unique event tokens will fall while [[performing|Performances]] songs. Tap the notes to collect them, then you can spend them to play the special event songs which give event points. See [[Events]]. |
+|![Tickets](http://fr.gl/static/img/ticket.png)| **Tickets** | Most songs require tickets to enter. They recharge automatically over time, or you can refill them using Glee coins. You can also get and give tickets from and to all your friends once a day. |
+|![Performer XP](http://fr.gl/static/img/boostC.png)| **Performer XP** | [[Performers]] collect XP when they successfully [[perform|Performances]] or when you give them [[boost cards|Story Cards]]. |
+|![Stars](http://fr.gl/static/img/star.png)| **Stars** | Gain stars by successfully completing [[performances|Performances]]. Collecting enough stars will unlock competition songs. Winning a competition song will unlock the next chapter and allow you to play even more songs. |
+| | **Likes** | Score high during your [[performances|Performances]] to get "Likes". They will boost the XP of the [[performers|Performers]] in your [[lineup|Lineup]]. |
+| | **Event points** | Collect as many event points as possible during events to win rewards (cards, coins, etc.). Event tokens you get from songs also count as event points, but you should play the event song to collect more. |
+| | **Profile icons** | Collect new and rare icons you can use to customize your profile. |
