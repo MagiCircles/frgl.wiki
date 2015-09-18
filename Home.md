@@ -3,5 +3,8 @@
 
 - [[Collectibles, Virtual Currency & Rewards]]
 - [[Story Cards]]
-- [[Performance]]
+- [[Performances]]
+- [[Performers]]
+- [[Recruiting]]
+- [[Skills]]
 - [[From School Idol Festival to Glee Forever]]
