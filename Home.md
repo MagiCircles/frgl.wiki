@@ -1,7 +1,7 @@
 ![fr.gl Glee Forever Wiki](http://i.imgur.com/zbIEzcP.png)
 ===
 
-- [[Virtual Currency]]
+- [[Collectibles, Virtual Currency & Rewards]]
 - [[Story Cards]]
 - [[Performance]]
 - [[From School Idol Festival to Glee Forever]]
