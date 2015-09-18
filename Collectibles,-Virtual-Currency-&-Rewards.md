@@ -8,7 +8,7 @@
 |![Event tokens](http://fr.gl/static/img/eventtoken.png)| **Event tokens** | During an [[event|Events]], unique event tokens will fall while [[performing|Performances]] songs. Tap the notes to collect them, then you can spend them to play the special event songs which give event points. See [[Events]]. |
 |![Tickets](http://fr.gl/static/img/ticket.png)| **Tickets** | Most songs require tickets to enter. They recharge automatically over time, or you can refill them using Glee coins. You can also get and give tickets from and to all your friends once a day. |
 |![Performer XP](http://fr.gl/static/img/boostC.png)| **Performer XP** | [[Performers]] collect XP when they successfully [[perform|Performances]] or when you give them [[boost cards|Story Cards]]. |
-|![Stars](http://fr.gl/static/img/star.png)| **Stars** | Gain stars by successfully completing [[performances|Performances]]. Collecting enough stars will unlock competition songs. Winning a competition song will unlock the next chapter and allow you to play even more songs. |
-| | **Likes** | Score high during your [[performances|Performances]] to get "Likes". They will boost the XP of the [[performers|Performers]] in your [[lineup|Lineup]]. |
+|![Stars](http://i.imgur.com/SX0D7hk.png)| **Stars** | Gain stars by successfully completing [[performances|Performances]]. Collecting enough stars will unlock competition songs. Winning a competition song will unlock the next chapter and allow you to play even more songs. |
+|![Likes](http://i.imgur.com/p6NkbV8.png) | **Likes** | Score high during your [[performances|Performances]] to get "Likes". They will boost the XP of the [[performers|Performers]] in your [[lineup|Lineup]]. |
 | | **Event points** | Collect as many event points as possible during events to win rewards (cards, coins, etc.). Event tokens you get from songs also count as event points, but you should play the event song to collect more. |
-| | **Profile icons** | Collect new and rare icons you can use to customize your profile. |
+|![Profile icons](http://i.imgur.com/OLm2lmC.png?1)| **Profile icons** | Collect new and rare icons you can use to customize your profile. |
