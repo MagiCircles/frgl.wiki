@@ -7,4 +7,6 @@
 - [[Performers]]
 - [[Recruiting]]
 - [[Skills]]
+- [[Events]]
+- [[Lineup]]
 - [[From School Idol Festival to Glee Forever]]
