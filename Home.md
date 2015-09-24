@@ -45,6 +45,7 @@ Game Summary
 * Participate in special events and receive exclusive items and rewards ♪
  - For a limited time, you can collect [[event tokens|Collectibles, Virtual Currency & Rewards]], play a special event [[song|Performances]], collect [[event points|Collectibles, Virtual Currency & Rewards]] and even get a [Super Rare card](http://fr.gl/cards/?is_event=on]!
  - [[Learn more about events|Events]]
+ - [List of all the events](http://fr.gl/events/)
 
 ***
 
