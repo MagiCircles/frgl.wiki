@@ -26,7 +26,7 @@ Vocabulary & Currency value
 | 10+1 Scouting | [[Premium Superpack|Recruiting]]. No free extra card. [[Recruiting|Recruiting]] 10 R+ cards at a time will give you 1 [[hall pass|Collectibles, Virtual Currency & Rewards]] but doesn't guarantee an SR+. |
 | Friends | Friends. You can't add friends in game, you need to connect your account with Facebook and be friend on Facebook with other Glee Forever players. |
 | Present Box | Prizes. Most of your rewards are collected directly, but there is a prize box for rank [[event|Events]] rewards or special promotion codes. You can also get "gifts" from your friends (which doesn't exist in School Idol Festival). |
-| Idolization | [[Stage-up|Story Cards]]. You can't have multiple time the same card, so if you get another copy after you maxed it out, it will transform into an XP card of the same rarity. Unlike School Idol Festival, there are multiple stage-ups per card. |
+| Idolization | [[Stage-up|Story Cards]]. You can't have multiple time the same card, so if you get another copy after you maxed it out, it will transform into an XP card of the same rarity and you will get an extra [[hall pass|Collectibles, Virtual Currency & Rewards]]. Unlike School Idol Festival, there are multiple stage-ups per card. |
 | Tasks/Assignments | [[Goals|Goals]] |
 | Home-screen Center | Doesn't exist. All the performers are visible on your home screen. |
 | Teams or 9 cards | [[Lineup]] of 5 to 8 [[cards|Story Cards]]. [[Lineups|Lineup]] depend on the [[performance|Performance]] and you edit them on the go before [[performing|Performances]]. |
