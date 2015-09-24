@@ -13,6 +13,7 @@ Game Summary
 * Let the game guide you through an exclusive Glee story featuring the best of Sue's tantrums and award-winning performances by New Directions ♪
  - Play [[songs|Performances]] to collect **[[Stars|Collectibles, Virtual Currency & Rewards]]** to unlock an additional "Selectional" song
  - Every time you play a "Selectional" song, you will be able to watch the next chapter of the story!
+ - Need some guidance? Emma is here to help with her unique pamphlets! Learn more about [[Goals]]
 
 ***
 
