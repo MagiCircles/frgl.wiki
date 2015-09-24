@@ -22,7 +22,8 @@ Vocabulary & Currency value
 | G Coins | Don't exist. |
 | 1 Blue ticket | = 2 [[Hall passes|Collectibles, Virtual Currency & Rewards]] |
 | HP/Stamina | Doesn't exist. You lose a [[performance|Performance]] if you can't get a least 1 [[star|Collectibles, Virtual Currency & Rewards]] at the end. |
-| 10+1 Scouting | Doesn't exist. [[Recruiting|Recruiting]] 10 R+ cards at a time will give you 1 [[hall pass|Collectibles, Virtual Currency & Rewards]] but doesn't guarantee an SR+. |
+| Solo Yolo | [[Premium Chance|Recruiting]] |
+| 10+1 Scouting | [[Premium Superpack|Recruiting]]. No free extra card. [[Recruiting|Recruiting]] 10 R+ cards at a time will give you 1 [[hall pass|Collectibles, Virtual Currency & Rewards]] but doesn't guarantee an SR+. |
 | Friends | Friends. You can't add friends in game, you need to connect your account with Facebook and be friend on Facebook with other Glee Forever players. |
 | Present Box | Prizes. Most of your rewards are collected directly, but there is a prize box for rank [[event|Events]] rewards or special promotion codes. You can also get "gifts" from your friends (which doesn't exist in School Idol Festival). |
 | Idolization | [[Stage-up|Story Cards]]. You can't have multiple time the same card, so if you get another copy after you maxed it out, it will transform into an XP card of the same rarity. Unlike School Idol Festival, there are multiple stage-ups per card. |
