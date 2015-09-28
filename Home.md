@@ -29,10 +29,11 @@ Game Summary
 
 ![Cards](http://www.klab.com/product/glee/images/intro_b_02.png)
 
-* Collect familiar faces like [[Rachel|Performances#Rachel]], [[Blaine|Performances#Blaine]], and [[Sam|Performances#Sam]] to complete character collections and unlock exclusive [solo songs](http://fr.gl/songs/?solo=on) ♪
+* Collect familiar faces like [[Rachel|Performances]], [[Blaine|Performances]], and [[Sam|Performances]] to complete character collections and unlock exclusive [solo songs](http://fr.gl/songs/?solo=on) ♪
  - You can get new cards by playing songs or by [[recruiting|Recruiting]] them
  - Some cards have special [[skills|Skills]] that can be activated during [[performances|Performances]].
  - Position your cards in your [[lineup|Lineup]] to play [[songs|Performances]].
+ - [[Performances]] and [[cards|Story Cards]] have different [[attributes|Attributes]]. Match them for a higher score!
 
  - [List of all the cards](http://fr.gl/cards/)
  - [[List of performers|Performers]]
