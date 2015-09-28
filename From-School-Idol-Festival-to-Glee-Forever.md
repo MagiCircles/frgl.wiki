@@ -14,7 +14,7 @@ Vocabulary & Currency value
 | Normal, Rare, Super Rare, Ultra Rare | [[Common, Rare, Super Rare, Ultra Rare|Story Cards]] |
 | Attributes (Smile, Pure, Cool) | [[Song types|Performances]] (Crazy, Cool, Hot, Deep, Fun, Classic). Performances and Cards may have up to 3 different song types. Each note in the performance may or may not have one of the performance's song types. When a note match one of the card song types, the value of the score for this note increases. |
 | ? XP | = ? [[XP|Story Cards]] |
-| Kizuna (or Bond) | Doesn't exist. Your performers get XP at the end of performances. |
+| Kizuna (or Bond) | Doesn't exist. Your performers get XP at the end of [[performances|Performances]]. |
 | LP | [[Tickets|Collectibles, Virtual Currency & Rewards]]. 1 ticket = 15 minutes. Easy = 1, Normal = 2, Hard = 3, Expert = 5 |
 | 1 Love Gem | = 10 [[Glee Coins|Collectibles, Virtual Currency & Rewards]]. Can be used to [[recruit|Recruiting]] cards or refill your tickets but not to succeed a failed [[performance|Performances]]. |
 | ? Rank | = ? Rank. You rank up using "[[Likes|Collectibles, Virtual Currency & Rewards]]" at the end of [[performances|Performances]]. |
