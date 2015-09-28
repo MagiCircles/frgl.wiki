@@ -4,7 +4,7 @@
 | ![performer]() | Blaine | Blaine Anderson | “The best part about Glee Club is that everyone gets to be a star.” | |
 | ![performer]() | Puck | Noah Puckerman | “As far as bad-asses go, I’m number wha.” | |
 | ![performer]() | Kurt | Kurt Hummel | “I’m proud to be different. It’s the best part about me.” | |
-| ![performer]() | finn | Finn Hudson | “The show must go…all over the place…or something” | |
+| ![performer]() | Finn | Finn Hudson | “The show must go…all over the place…or something” | |
 | ![performer]() | Sam | Sam Evans | “Call me White Chocolate.” | |
 | ![performer]() | Artie | Artie Abrams | “When you’re rolling with Artie Abrams, anything can happen.” | |
 | ![performer]() | Tina | Tina Cohen-Chang | “That seems a little Tina Cohen-Chang. Respect.” | |
