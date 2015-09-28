@@ -1,6 +1,3 @@
-Story Cards
-===========
-
 A story card describes a dramatic event occurring in the story, and how it positively affects your game.
 
 You can get story cards from lots of places, but the easiest way is by [[performing|Performances]]. You receive one story card for every star you earn.
