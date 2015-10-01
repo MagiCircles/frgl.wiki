@@ -14,7 +14,8 @@ List of all available goals
 | Color | # |Name | Action | Reward |
 |-------|---|------|--------|--------|
 | Red | Daily#1 | Make today a good day | Complete a daily song on easy or harder | 1 Glee coin |
-| Red | Daily#2 | No one's perfect, so why try? | Achieve 1000 perfect notes in total | 3 Glee coins |
+| Red | Daily#2 | Sing it out now! | Complete any 10 songs | 2 Glee coins |
+| Red | Daily#3 | No one's perfect, so why try? | Achieve 1000 perfect notes in total | 3 Glee coins |
 | Green | last | Take it to the next level | Increase your player level to 18 | 10 Glee coins |
 | Purple | ? | Can't win if you don't show up! | Play 20 days total | 5 Glee Coins |
 | Purple | ? | // | Play 30 days total | 10 Glee coins |
@@ -23,5 +24,7 @@ List of all available goals
 | Pink | ? | // | Unlock 60 common performers | +200 Boost Card |
 | Dark Blue | ? | A little homework can't hurt | Boost 60 performers to level 10 or higher | +50 Boost Card |
 | Dark Blue | ? | // | Boost 70 performers to level 10 or higher | +50 Boost Card |
+| Dark Blue | ? | // | Boost 30 performers to level 20 or higher | 23 Glee Coins |
+| Dark Blue | ? | // | Boost 80 performers to level 10 or higher | +50 Boost Card |
 | Yellow | ? | Time for a make-over! | Stage-up your performers 30 times | +50 Boost Card |
 | Yellow | ? | // | Stage-up your performers 40 times | +50 Boost Card |
