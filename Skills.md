@@ -17,7 +17,3 @@ _The value of the **?** depends on the card._
 | ![Great Timing](http://fr.gl/static/img/greattiming.png) | Great Timing | Add ? points to the score | Every ? seconds | [![Browse cards](http://i.imgur.com/bGExqWe.png?1)](http://fr.gl/cards/?skill=greattiming) |
 | ![Vocal Run](http://fr.gl/static/img/vocalrun.png) | Vocal Run | Add ? points to the score | Every ? unbroken combo notes | [![Browse cards](http://i.imgur.com/bGExqWe.png?1)](http://fr.gl/cards/?skill=vocalrun) |
 | ![Extra Effort](http://fr.gl/static/img/extraeffort.png) | Extra Effort | Change all OK notes to Great, and Great notes to perfect for ? seconds | Every ? OK (or better) notes | [![Browse cards](http://i.imgur.com/bGExqWe.png?1)](http://fr.gl/cards/?skill=extraeffort) |
-
-Skill per cards
-===
-
