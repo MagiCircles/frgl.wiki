@@ -29,3 +29,4 @@ List of all available goals
 | Dark Blue | ? | // | Boost 90 performers to level 10 or higher | +50 Boost Card |
 | Yellow | ? | Time for a make-over! | Stage-up your performers 30 times | +50 Boost Card |
 | Yellow | ? | // | Stage-up your performers 40 times | +50 Boost Card |
+| Yellow | ? | // | Stage-up your performers 50 times | 10 Glee coins |
