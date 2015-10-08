@@ -6,6 +6,7 @@
 - [[What are the Story Cards?|Story Cards]]
 - [[How to recruit new unlock/stage-up cards?|Recruiting]]
 - [[How to change your Lineup?|Lineup]]
+- [[About the Inbox|Inbox]]
 - [[What are Skills and what do they do?|Skills]]
 - [[From School Idol Festival to Glee Forever]]
 
