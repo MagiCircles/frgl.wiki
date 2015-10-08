@@ -1,5 +1,7 @@
 How to perform (or play a song)?
----
+===
+
+Tap on any unlocked song to perform it.
 
 _Glee Forever follows the style of most rhythm games, so if you already played some in the past, you can skip this section._
 
@@ -9,8 +11,48 @@ _Glee Forever follows the style of most rhythm games, so if you already played s
 | ![](http://imgur.com/d7EAFk0.png) | If two notes have bars in them, tap both simultaneously.  |
 | ![](http://imgur.com/oPEG2X4.png) | If the note has a tail, tap and hold until the tail ends. |
 
+Virtual money to play
+===
+
+There are 2 different virtual money you can spend in the game to perform a song:
+
+- **Tickets**: Most songs require tickets to play. Harder songs require more tickets. If you run out of tickets, you can get more:
+ - Tickets will automatically refill over time. Wait 15 minutes for 1 ticket.
+ - Refill your tickets immediately by using [[Glee coins|Collectibles, Virtual Currency & Rewards]].
+ - Get tickets as gifts from friends. [[How to make friends?]]
+
+- Monthly challenge event songs require event tokens to play. During an event, you can collect event tokens from any song other than the event song.
+ - [How to collect event tokens?](#event-tokens-notes)
+ - [[Learn more about events|Events]]
+
+Types of songs
+===
+
+There are different types of songs you can play:
+
+- **Chapter songs**: Play the main story by performing chapter songs. To revisit chapters, tap a chapter button at the bottom. If you are connected to Facebook, your friends' profile icons indicate the chapter they’ve reached. 
+
+- **Solo songs**: Tap the solo songs button to see the list of solo songs. Solo songs are more likely to reward you with [[story cards|Story Cards]] about that character, like [[unlocks|Story Cards]], [[stage-ups|Story Cards]], and [[boosts|Story Cards]].
+
+- **Event songs**: Tap the event button to see what events are happening right now. You might see a monthly challenge, or the daily song (different every day). [[Learn more about events|Events]].
+
+How to unlock the locked songs?
+===
+
+Is your favorite song locked? Unlock it!
+
+- Unlock harder versions of a song by meeting the requirements set for each song. Usually, you have to get 2 stars from a difficulty song to unlock the same song with a higher difficulty song.
+
+- Unlock competition songs (on the right panel) by collecting a certain amount of stars.
+
+- Unlock the next chapter by completing this chapter's competition song (on the right panel).
+
+- Unlock a character's solo song by collecting [[stage-up story cards|Story Cards]] for that character.
+
+![](http://i.imgur.com/1mDcAaJ.png)
+
 Notes Accuracy
----
+==
 
 Tapping the notes in time with the rhythm earns you points. For this reason, it's not recommended at all to play without sound.
 
@@ -26,7 +68,7 @@ The closer to a **PERFECT** you get, the more points you earn. A **MISS** won’
 Some [[performers|Performers]] have a [[skill|Skills]] that can be activated during a song and ease the accuracy of the notes.
 
 Scoring
----
+===
 
 Your [[performers|Performers']] abilities affect how many points you get:
 
@@ -38,13 +80,13 @@ Your [[performers|Performers']] abilities affect how many points you get:
 
 - You score bonus points if the note's color matches the performer's song attribute color. See [[Attributes]] for more information.
 
-Event Notes
----
+Event Tokens Notes
+===
 
 If there is an [[event|Events]] going on, certain notes will have [[event tokens|Collectibles, Virtual Currency & Rewards]] inside them. Just tap the note to collect it. If you miss the note, you'll not get the event token.
 
 Combo & Spotlight Mode
----
+===
 
 Getting two or more **GREAT** or **PERFECT** in a row will start a combo, which will also increase the bonus meter. An **OK**, **POOR**, or **MISS** will break the combo, and the bonus meter will reset.
 
@@ -59,7 +101,7 @@ Filling up the combo meter while all the letters are lit will start the spotligh
 In the settings, you can activate the option to **activate spotlight mode manually**. In that case, you must tap the tab on either side of the meter to start it. This option might be useful for advanced players who know the best moment during a song in which they will get a lot of points thanks to the spotlight mode.
 
 End of the performance
----
+===
 
 ![](http://imgur.com/7UDML8Y.png)
 
