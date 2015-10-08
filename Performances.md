@@ -7,7 +7,7 @@ _Glee Forever follows the style of most rhythm games, so if you already played s
 
 |                                   |                                                           |
 |-----------------------------------|-----------------------------------------------------------|
-| ![](http://imgur.com/Z6mv6pW.png) | Tap on a note when it reaches the performer.              |
+| ![](http://imgur.com/Z6mv6pW.png) | Tap on a note when it reaches the performer card.         |
 | ![](http://imgur.com/d7EAFk0.png) | If two notes have bars in them, tap both simultaneously.  |
 | ![](http://imgur.com/oPEG2X4.png) | If the note has a tail, tap and hold until the tail ends. |
 
@@ -65,20 +65,20 @@ Depending on how close you were to the rhythm when you tapped the note, you will
 
 The closer to a **PERFECT** you get, the more points you earn. A **MISS** won’t earn you any points.
 
-Some [[performers|Performers]] have a [[skill|Skills]] that can be activated during a song and ease the accuracy of the notes.
+Some [[cards|Story Cards]] have a [[skill|Skills]] that can be activated during a song and ease the accuracy of the notes.
 
 Scoring
 ===
 
-Your [[performers|Performers']] abilities affect how many points you get:
+Your [[cards|Story Cards]] abilities affect how many points you get:
 
-- Each performer have a **performance ability** that corresponds to the points you get when you tap a note on this performer. You can find the potential performance abilities for all the cards in [fr.gl](http://fr.gl/cards/).
+- Each card have a **performance ability** that corresponds to the points you get when you tap a note on this card. You can find the potential performance abilities for all the cards in [fr.gl](http://fr.gl/cards/).
 
-- To increase the performers' performance abilities, rank up your cards by using [[boost cards|Story Cards]] or by [winning performances](#end-of-the-performance).
+- To increase the cards' performance abilities, rank up your cards by using [[boost cards|Story Cards]] or by [winning performances](#end-of-the-performance).
 
-- Some [[performers|Performers]] have a [[skill|Skills]] that can be activated during a song and give you points.
+- Some [[cards|Story Cards]] have a [[skill|Skills]] that can be activated during a song and give you points.
 
-- You score bonus points if the note's color matches the performer's song attribute color. See [[Attributes]] for more information.
+- You score bonus points if the note's color matches the card's song type color. See [[Attributes]] for more information.
 
 Event Tokens Notes
 ===
@@ -92,7 +92,7 @@ Getting two or more **GREAT** or **PERFECT** in a row will start a combo, which 
 
 A full bonus meter will light up a letter of the "glee" logo, and give you a boost with your scores. As you light up more letters, you will get more score boost.
 
-Light up all the letters to activate the **spotlight mode**. This mode will count the points you get as if all the notes and performers [[attributes|Attributes]] match.
+Light up all the letters to activate the **spotlight mode**. This mode will count the points you get as if all the notes and cards [[attributes|Attributes]] match.
 
 ![](http://imgur.com/kCZfz0n.png)
 
@@ -111,7 +111,7 @@ To win the song, score enough points to earn at least one [[star|Collectibles, V
 
 Your final score determines your [[rewards|Collectibles, Virtual Currency & Rewards]].
 
-Every successful performance generates [[Likes|Collectibles, Virtual Currency & Rewards]] which transform into XP for each [[performers|Performers]]. Every performer in the [[lineup|Lineup]] also automatically collects some XP as well.
+Every successful performance generates [[Likes|Collectibles, Virtual Currency & Rewards]] which transform into XP for each [[cards|Story Card]]. Every card in the [[lineup|Lineup]] also automatically collects some XP as well.
 
 You get one [[story card|Story Cards]] for each [[star|Collectibles, Virtual Currency & Rewards]] you earn.
 
