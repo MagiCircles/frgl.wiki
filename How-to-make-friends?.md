@@ -2,7 +2,8 @@
 
 You must connect to Facebook to interact with friends. If you haven’t already, tap on the Facebook icon on the main menu to connect.
 
-Benefits to being connected:
+###### Benefits to being connected:
+
 - Track your friends’ progress in the single player chapters.
 - Compare your high scores to your friends’ in the song leaderboards.
 - Use the ‘GIFT’ button on the main menu to give and receive tickets.
