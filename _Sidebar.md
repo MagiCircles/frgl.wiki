@@ -1,18 +1,18 @@
 ###### Guides
 
 - **[[Get started|Home]]**
-- [[How to play events?|Events]]
 - [[How to perform songs?|Performances]]
+- [[How to play events?|Events]]
 - [[What are the Story Cards?|Story Cards]]
 - [[How to recruit new unlock/stage-up cards?|Recruiting]]
-- [[How to optimize your Lineup?|Lineup]]
+- [[How to change your Lineup?|Lineup]]
 - [[What are Skills and what do they do?|Skills]]
 - [[From School Idol Festival to Glee Forever]]
 
 ###### fr.gl Community
 
-- [[How to make friends?]]
-- [[How to share your collection?]]
+- [[How to make friends?]] _coming soon_
+- [[How to share your collection?]] _coming soon_
 
 ###### Database
 
