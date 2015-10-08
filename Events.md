@@ -49,8 +49,8 @@ You want as many of these as you can get! Performing the monthly challenge is th
 
 ##### Monthly challenge song
 
-| Difficulty | Event tokens required | Score | Event points you get |
-|------------|-----------------------|-------|----------------------|
+| Difficulty | Event tokens to play | Score | Event points you get |
+|------------|----------------------|-------|----------------------|
 | Easy       | 20 | ![Star](http://i.imgur.com/SX0D7hk.png) | ? |
 | Easy       | 20 | ![Star](http://i.imgur.com/SX0D7hk.png) ![Star](http://i.imgur.com/SX0D7hk.png) | ? |
 | Easy       | 20 | ![Star](http://i.imgur.com/SX0D7hk.png) ![Star](http://i.imgur.com/SX0D7hk.png) ![Star](http://i.imgur.com/SX0D7hk.png) | 140 |
