@@ -1,7 +1,6 @@
-- **[[Get started|Home]]**
-
 ###### Guides
 
+- **[[Get started|Home]]**
 - [[How to play events?|Events]]
 - [[How to perform songs?|Performances]]
 - [[What are the Story Cards?|Story Cards]]
