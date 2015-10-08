@@ -22,4 +22,4 @@
 - [[List of Performers|Performers]]
 - [[List of Collectibles, Virtual Currency & Rewards|Collectibles, Virtual Currency & Rewards]]
 - [[List of Goals|Goals]]
-- [[List of Song types (or "attributes")|Attributes]]
+- [[List of Song types (or "attributes")|Attributes]] _coming soon_
