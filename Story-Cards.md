@@ -45,16 +45,25 @@ These cards represent different versions of the [[performers|Performers]]. They 
 
 Tap the cards to see the details:
 - **Rarity**: Cards can be Common, Rare, Super Rare, or Ultra Rare. Rarer cards have stronger [[skills|Skills]] and performance abilities.
+
 - **Performance Ability**: This is the base number of points this card can score with a tap. [[Learn more about performances|Performances]].
+
 - **Song Types**:. A card has between 1 and 3 song types. If one matches a note's color, they score bonus points when tapped successfully.
+
 - **Stage**: A card has 2-4 stages depending on rarity, indicated by the microphones along the top. Stage up a card by collecting their [stage up cards](#stage-up-card) from song rewards or recruiting. This increases their level cap and levels up their skill.
+
 - **Level (Lv)**: Collect enough XP and the card will level up, increasing their performance ability. Cards collect XP by [[performing|Performances]], but the most effective way to level up your cards it to tap the boost button to use [boost cards](#boost-cards).  If the current level equals the level cap, the card must stage up to raise the cap. Then they can level up some more. If a card's level reaches the final cap, you receive a prize.
+
 - **Skill**: Rare cards or higher have skills that make them more valuable during performances. Skills trigger themselves based on factors described in the skill details. [[Learn more about skills|Skills]].
+
 - **FAV**: If you tap the FAV button, the game will select this card above all others of this character when constructing a lineup. [[Learn more about performances|Performances]] and [[learn more about lineups|Lineup]].
 
 ![details](http://i.imgur.com/MngtY6Y.png)
 
-The best way to unlock Rare, Super Rare, and Ultra Rare cards is by [[recruiting|Recruiting]] them.
+There are multiple ways to get new unlock cards:
+- You already have a collection of Common unlock cards when you start the game. Their performance abilities are low, so you'll have to get rarer cards to score higher.
+- The best way to unlock Rare, Super Rare, and Ultra Rare cards is by [[recruiting|Recruiting]] them.
+- You can get cards from some songs, especially when you participate in [[events|Events]].
 
 [![Browse all the cards](http://i.imgur.com/bGExqWe.png)](http://fr.gl/cards/?type=unlock)
 
