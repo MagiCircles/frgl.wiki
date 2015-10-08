@@ -12,7 +12,7 @@
 
 ###### fr.gl Community
 
-- [[How to make friends?]] _coming soon_
+- [[How to make friends?]]
 - [[How to share your collection?]] _coming soon_
 
 ###### Database
