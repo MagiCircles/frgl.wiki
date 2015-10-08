@@ -19,6 +19,7 @@ List of all available goals
 | Green | last | Take it to the next level | Increase your player level to 18 | 10 Glee coins |
 | Purple | ? | Can't win if you don't show up! | Play 20 days total | 5 Glee Coins |
 | Purple | ? | // | Play 30 days total | 10 Glee coins |
+| Purple | ? | // | Play 50 days total | 10 Glee coins |
 | Light Blue | last | Reach for the stars | Earch 260 new stars | 5 Glee Coins |
 | Pink | ? | Where is everyone? | Unlock 50 common performers | +100 Boost Card |
 | Pink | ? | // | Unlock 60 common performers | +200 Boost Card |
