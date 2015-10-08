@@ -16,12 +16,12 @@ Virtual money to play
 
 There are 2 different virtual money you can spend in the game to perform a song:
 
-- **Tickets**: Most songs require tickets to play. Harder songs require more tickets. If you run out of tickets, you can get more:
+- ![Tickets](http://fr.gl/static/img/ticket.png) **Tickets**: Most songs require tickets to play. Harder songs require more tickets. If you run out of tickets, you can get more:
  - Tickets will automatically refill over time. Wait 15 minutes for 1 ticket.
  - Refill your tickets immediately by using [[Glee coins|Collectibles, Virtual Currency & Rewards]].
  - Get tickets as gifts from friends. [[How to make friends?]]
 
-- **Event tokens**: Monthly challenge event songs require event tokens to play. During an event, you can collect event tokens from any song other than the event song.
+- ![Event tokens](http://fr.gl/static/img/eventtoken.png) **Event tokens**: Monthly challenge event songs require event tokens to play. During an event, you can collect event tokens from any song other than the event song.
  - [How to collect event tokens?](#event-tokens-notes)
  - [[Learn more about events|Events]]
 
@@ -30,11 +30,11 @@ Types of songs
 
 There are different types of songs you can play:
 
-- **Chapter songs**: Play the main story by performing chapter songs. To revisit chapters, tap a chapter button at the bottom. If you are connected to Facebook, your friends' profile icons indicate the chapter they’ve reached. 
-
-- **Solo songs**: Tap the solo songs button to see the list of solo songs. Solo songs are more likely to reward you with [[story cards|Story Cards]] about that character, like [[unlocks|Story Cards]], [[stage-ups|Story Cards]], and [[boosts|Story Cards]].
-
-- **Event songs**: Tap the event button to see what events are happening right now. You might see a monthly challenge, or the daily song (different every day). [[Learn more about events|Events]].
+| Image | Type              | How to play? |
+|-------|-------------------|--------------|
+| ![](http://i.imgur.com/FhDexMV.png) | **Chapter songs** | Play the main story by performing chapter songs. To revisit chapters, tap a chapter button at the bottom. If you are connected to Facebook, your friends' profile icons indicate the chapter they’ve reached. |
+| ![](http://i.imgur.com/kh7VikE.png) | **Solo songs** | Tap the solo songs button to see the list of solo songs. Solo songs are more likely to reward you with [[story cards|Story Cards]] about that character, like [[unlocks|Story Cards]], [[stage-ups|Story Cards]], and [[boosts|Story Cards]]. |
+| ![](http://i.imgur.com/DEgk6iR.png) | **Event songs** | Tap the event button to see what events are happening right now. You might see a monthly challenge, or the daily song (different every day). [[Learn more about events|Events]]. |
 
 How to unlock the locked songs?
 ===
