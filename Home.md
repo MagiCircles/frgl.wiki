@@ -33,7 +33,7 @@ Game Summary
  - You can get new cards by playing songs or by [[recruiting|Recruiting]] them
  - Some cards have special [[skills|Skills]] that can be activated during [[performances|Performances]].
  - Position your cards in your [[lineup|Lineup]] to play [[songs|Performances]].
- - [[Performances]] and cards have different [[attributes|Attributes]]. Match them for a higher score!
+ - There are different [[attributes|Attributes]] associated with cards and songs. Match them for a higher score!
 
  - [List of all the cards](http://fr.gl/cards/)
  - [[List of performers|Performers]]
