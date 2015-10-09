@@ -19,7 +19,7 @@ There are 2 different virtual money you can spend in the game to perform a song:
 - ![Tickets](http://fr.gl/static/img/ticket.png) **Tickets**: Most songs require tickets to play. Harder songs require more tickets. If you run out of tickets, you can get more:
  - Tickets will automatically refill over time. Wait 15 minutes for 1 ticket.
  - Refill your tickets immediately by using [[Glee coins|Collectibles, Virtual Currency & Rewards]].
- - Get tickets as gifts from friends. [[How to make friends?]]
+ - Get tickets as gifts from friends. [[How to make friends?|Friends]]
 
 - ![Event tokens](http://fr.gl/static/img/eventtoken.png) **Event tokens**: Monthly challenge event songs require event tokens to play. During an event, you can collect event tokens from any song other than the event song.
  - [How to collect event tokens?](#event-tokens-notes)
