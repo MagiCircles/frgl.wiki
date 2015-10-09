@@ -83,6 +83,8 @@ Your [[cards|Story Cards]] abilities affect how many points you get:
 Event Tokens Notes
 ===
 
+![Event tokens](http://fr.gl/static/img/eventtoken.png)
+
 If there is an [[event|Events]] going on, certain notes will have [[event tokens|Collectibles, Virtual Currency & Rewards]] inside them. Just tap the note to collect it. If you miss the note, you'll not get the event token.
 
 Combo & Spotlight Mode
@@ -116,3 +118,19 @@ Every successful performance generates [[Likes|Collectibles, Virtual Currency & 
 You get one [[story card|Story Cards]] for each [[star|Collectibles, Virtual Currency & Rewards]] you earn.
 
 [![Browse all the cards](http://i.imgur.com/bGExqWe.png)](http://fr.gl/cards/)
+
+Leaderboard
+===
+
+If you’re connected to facebook, use the leaderboard to compare your best scores with your friends. Or you can compare against the best players in the world.
+
+![](http://i.imgur.com/bWdpWTX.png)
+
+Achievements
+===
+
+Each song at each difficulty has nine achievements. You can only fulfill a specific achievement and collect its reward once.
+
+The trophy icon on the song entry shows how many you’ve already won. Tap it to see more details.
+
+![](http://i.imgur.com/2Bxiojx.png)
