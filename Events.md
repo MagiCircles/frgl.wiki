@@ -32,8 +32,8 @@ You want as many of these as you can get! Performing the monthly challenge is th
 
 ##### Regular songs
 
-| Difficulty | Tickets to play | Score | Event points you get |
-|------------|-----------------------|-------|----------------------|
+| Difficulty | Tickets | Score | Event points |
+|------------|---------|-------|--------------|
 | Easy       | 1 | ![Star](http://i.imgur.com/SX0D7hk.png) | ? |
 | Easy       | 1 | ![Star](http://i.imgur.com/SX0D7hk.png) ![Star](http://i.imgur.com/SX0D7hk.png) | ? |
 | Easy       | 1 | ![Star](http://i.imgur.com/SX0D7hk.png) ![Star](http://i.imgur.com/SX0D7hk.png) ![Star](http://i.imgur.com/SX0D7hk.png) | 14 |
@@ -49,8 +49,8 @@ You want as many of these as you can get! Performing the monthly challenge is th
 
 ##### Monthly challenge song
 
-| Difficulty | Event tokens to play | Score | Event points you get |
-|------------|----------------------|-------|----------------------|
+| Difficulty | Event tokens | Score | Event points |
+|------------|--------------|-------|--------------|
 | Easy       | 20 | ![Star](http://i.imgur.com/SX0D7hk.png) | ? |
 | Easy       | 20 | ![Star](http://i.imgur.com/SX0D7hk.png) ![Star](http://i.imgur.com/SX0D7hk.png) | ? |
 | Easy       | 20 | ![Star](http://i.imgur.com/SX0D7hk.png) ![Star](http://i.imgur.com/SX0D7hk.png) ![Star](http://i.imgur.com/SX0D7hk.png) | 140 |
