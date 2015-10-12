@@ -24,11 +24,11 @@ Boost card
 
 ![Boost Card](http://imgur.com/Ihkui2p.png)
 
-Collect and use these later to boost individual performers’ XP and level.
+Collect and use these later to boost individual [unlock cards](#unlock-card) XP and level.
 
-Some boost cards can only be used on a specific character, but others can be used on any [[Performers|performers]]. Rarer cards provide more boost XP.
+Some boost cards can only be used on cards of a specific character, but others can be used on any [unlock card](#unlock-card). Rarer cards provide more boost XP.
 
-Tap the boost button on a [[performers|Performers]]’s details. It will show you all your cards that can be used on this [[performer|Performers]].
+Tap the boost button on a [unlock card](#unlock-card)’s details. It will show you all your cards that can be used on this card.
 
 Once used, boost cards disappear.
 
