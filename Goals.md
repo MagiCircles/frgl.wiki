@@ -23,6 +23,8 @@ List of all available goals
 | Light Blue | last | Reach for the stars | Earch 260 new stars | 5 Glee Coins |
 | Pink | ? | Where is everyone? | Unlock 50 common performers | +100 Boost Card |
 | Pink | ? | // | Unlock 60 common performers | +200 Boost Card |
+| Pink | ? | // | Unlock 30 rare performers | +200 Boost Card |
+| Pink | ? | Were you born to be super? | Unlock 10 super rare performers | +200 Boost Card |
 | Dark Blue | ? | A little homework can't hurt | Boost 60 performers to level 10 or higher | +50 Boost Card |
 | Dark Blue | ? | // | Boost 70 performers to level 10 or higher | +50 Boost Card |
 | Dark Blue | ? | // | Boost 30 performers to level 20 or higher | 23 Glee Coins |
@@ -30,6 +32,8 @@ List of all available goals
 | Dark Blue | ? | // | Boost 90 performers to level 10 or higher | +50 Boost Card |
 | Dark Blue | ? | // | Boost 40 performers to level 20 or higher | +50 Boost Card |
 | Dark Blue | ? | // | Boost 100 performers to level 10 or higher | +50 Boost Card |
+| Dark Blue | ? | // | Boost 110 performers to level 10 or higher | 25 Glee Coins
 | Yellow | ? | Time for a make-over! | Stage-up your performers 30 times | +50 Boost Card |
 | Yellow | ? | // | Stage-up your performers 40 times | +50 Boost Card |
 | Yellow | ? | // | Stage-up your performers 50 times | 10 Glee coins |
+| Yellow | ? | // | Stage-up your performers 60 times | +50 Boost Card |
