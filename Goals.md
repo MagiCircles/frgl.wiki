@@ -17,37 +17,37 @@ List of all available goals
 | Red / Sing it out now! | Daily#2 | Complete any 10 songs | 2 Glee coins |
 | Red / No one's perfect, so why try? | Daily#3 | Achieve 1000 perfect notes in total | 3 Glee coins |
 | Green / Take it to the next level | ? | Increase your player level to 18 | 10 Glee coins |
-| ![That pain? It's called success](http://i.imgur.com/aj9aITW.png) | ? | Complete 12 different chapter songs or solo songs on Expert | 10 Glee coins |
-| ![That pain? It's called success](http://i.imgur.com/aj9aITW.png) | ? | Complete 24 different songs or solo songs on Expert | 10 Glee coins |
-| ![That pain? It's called success](http://i.imgur.com/aj9aITW.png) | ? | Complete 30 different songs or solo songs on Expert | 10 Glee coins |
-| ![That pain? It's called success](http://i.imgur.com/aj9aITW.png) | ? | Complete 36 different songs or solo songs on Expert | 10 Glee coins |
-| ![That pain? It's called success](http://i.imgur.com/aj9aITW.png) | ? | Complete 18 different chapter songs or solo songs on Expert | 10 Glee coins |
-| ![Can't win if you don't show up!](http://i.imgur.com/9JaeGof.png) | ? | Play 20 days total | 5 Glee Coins |
-| ![Can't win if you don't show up!](http://i.imgur.com/9JaeGof.png) | ? | Play 30 days total | 10 Glee coins |
-| ![Can't win if you don't show up!](http://i.imgur.com/9JaeGof.png) | ? | Play 50 days total | 10 Glee coins |
-| ![Reach for the stars](http://i.imgur.com/DeFDHeW.png) | ? | Earch 260 new stars | 5 Glee Coins |
-| ![Reach for the stars](http://i.imgur.com/DeFDHeW.png) | ? | Earn 270 new stars | 5 Glee coins |
-| ![Reach for the stars](http://i.imgur.com/DeFDHeW.png) | ? | Earn 280 new stars | 5 Glee coins |
-| ![Reach for the stars](http://i.imgur.com/DeFDHeW.png) | ? | Earn 290 new stars | 5 Glee coins |
-| ![Reach for the stars](http://i.imgur.com/DeFDHeW.png) | ? | Earn 300 new stars | 5 Glee coins |
-| ![Reach for the stars](http://i.imgur.com/DeFDHeW.png) | ? | Earn 320 new stars | 5 Glee coins |
-| ![Reach for the stars](http://i.imgur.com/DeFDHeW.png) | ? | Earn 340 new stars | 5 Glee coins |
-| ![Reach for the stars](http://i.imgur.com/DeFDHeW.png) | ? | Earn 360 new stars | 5 Glee coins |
-| ![Reach for the stars](http://i.imgur.com/DeFDHeW.png) | ? | Earn 380 new stars | 5 Glee coins |
-| ![Reach for the stars](http://i.imgur.com/DeFDHeW.png) | ? | Earn 400 new stars | 5 Glee coins |
+| ![That pain? It's called success](http://i.imgur.com/aj9aITW.png?1) | ? | Complete 12 different chapter songs or solo songs on Expert | 10 Glee coins |
+| ![That pain? It's called success](http://i.imgur.com/aj9aITW.png?1) | ? | Complete 24 different songs or solo songs on Expert | 10 Glee coins |
+| ![That pain? It's called success](http://i.imgur.com/aj9aITW.png?1) | ? | Complete 30 different songs or solo songs on Expert | 10 Glee coins |
+| ![That pain? It's called success](http://i.imgur.com/aj9aITW.png?1) | ? | Complete 36 different songs or solo songs on Expert | 10 Glee coins |
+| ![That pain? It's called success](http://i.imgur.com/aj9aITW.png?1) | ? | Complete 18 different chapter songs or solo songs on Expert | 10 Glee coins |
+| ![Can't win if you don't show up!](http://i.imgur.com/9JaeGof.png?1) | ? | Play 20 days total | 5 Glee Coins |
+| ![Can't win if you don't show up!](http://i.imgur.com/9JaeGof.png?1) | ? | Play 30 days total | 10 Glee coins |
+| ![Can't win if you don't show up!](http://i.imgur.com/9JaeGof.png?1) | ? | Play 50 days total | 10 Glee coins |
+| ![Reach for the stars](http://i.imgur.com/DeFDHeW.png?1) | ? | Earch 260 new stars | 5 Glee Coins |
+| ![Reach for the stars](http://i.imgur.com/DeFDHeW.png?1) | ? | Earn 270 new stars | 5 Glee coins |
+| ![Reach for the stars](http://i.imgur.com/DeFDHeW.png?1) | ? | Earn 280 new stars | 5 Glee coins |
+| ![Reach for the stars](http://i.imgur.com/DeFDHeW.png?1) | ? | Earn 290 new stars | 5 Glee coins |
+| ![Reach for the stars](http://i.imgur.com/DeFDHeW.png?1) | ? | Earn 300 new stars | 5 Glee coins |
+| ![Reach for the stars](http://i.imgur.com/DeFDHeW.png?1) | ? | Earn 320 new stars | 5 Glee coins |
+| ![Reach for the stars](http://i.imgur.com/DeFDHeW.png?1) | ? | Earn 340 new stars | 5 Glee coins |
+| ![Reach for the stars](http://i.imgur.com/DeFDHeW.png?1) | ? | Earn 360 new stars | 5 Glee coins |
+| ![Reach for the stars](http://i.imgur.com/DeFDHeW.png?1) | ? | Earn 380 new stars | 5 Glee coins |
+| ![Reach for the stars](http://i.imgur.com/DeFDHeW.png?1) | ? | Earn 400 new stars | 5 Glee coins |
 | Pink / Where is everyone? | ? | Unlock 50 common performers | +100 Boost Card |
 | // | ? | Unlock 60 common performers | +200 Boost Card |
 | // | ? | Unlock 30 rare performers | +200 Boost Card |
-| ![Were you born to be super?](http://i.imgur.com/kRAVrg0.png) | ? | Unlock 10 super rare performers | +200 Boost Card |
-| ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png) | ? | Boost 60 performers to level 10 or higher | +50 Boost Card |
-| ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png) | ? | Boost 70 performers to level 10 or higher | +50 Boost Card |
-| ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png) | ? | Boost 30 performers to level 20 or higher | 23 Glee Coins |
-| ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png) | ? | Boost 80 performers to level 10 or higher | +50 Boost Card |
-| ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png) | ? | Boost 90 performers to level 10 or higher | +50 Boost Card |
-| ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png) | ? | Boost 40 performers to level 20 or higher | +50 Boost Card |
-| ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png) | ? | Boost 100 performers to level 10 or higher | +50 Boost Card |
-| ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png) | ? | Boost 110 performers to level 10 or higher | 25 Glee Coins
-| ![Time for a make-over!](http://i.imgur.com/GwMicxa.png) | ? | Stage-up your performers 30 times | +50 Boost Card |
-| ![Time for a make-over!](http://i.imgur.com/GwMicxa.png) | ? | Stage-up your performers 40 times | +50 Boost Card |
-| ![Time for a make-over!](http://i.imgur.com/GwMicxa.png) | ? | Stage-up your performers 50 times | 10 Glee coins |
-| ![Time for a make-over!](http://i.imgur.com/GwMicxa.png) | ? | Stage-up your performers 60 times | +50 Boost Card |
+| ![Were you born to be super?](http://i.imgur.com/kRAVrg0.png?1) | ? | Unlock 10 super rare performers | +200 Boost Card |
+| ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png?1) | ? | Boost 60 performers to level 10 or higher | +50 Boost Card |
+| ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png?1) | ? | Boost 70 performers to level 10 or higher | +50 Boost Card |
+| ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png?1) | ? | Boost 30 performers to level 20 or higher | 23 Glee Coins |
+| ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png?1) | ? | Boost 80 performers to level 10 or higher | +50 Boost Card |
+| ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png?1) | ? | Boost 90 performers to level 10 or higher | +50 Boost Card |
+| ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png?1) | ? | Boost 40 performers to level 20 or higher | +50 Boost Card |
+| ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png?1) | ? | Boost 100 performers to level 10 or higher | +50 Boost Card |
+| ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png?1) | ? | Boost 110 performers to level 10 or higher | 25 Glee Coins
+| ![Time for a make-over!](http://i.imgur.com/GwMicxa.png?1) | ? | Stage-up your performers 30 times | +50 Boost Card |
+| ![Time for a make-over!](http://i.imgur.com/GwMicxa.png?1) | ? | Stage-up your performers 40 times | +50 Boost Card |
+| ![Time for a make-over!](http://i.imgur.com/GwMicxa.png?1) | ? | Stage-up your performers 50 times | 10 Glee coins |
+| ![Time for a make-over!](http://i.imgur.com/GwMicxa.png?1) | ? | Stage-up your performers 60 times | +50 Boost Card |
