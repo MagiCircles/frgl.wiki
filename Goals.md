@@ -16,11 +16,25 @@ List of all available goals
 | Red | Daily#1 | Make today a good day | Complete a daily song on easy or harder | 1 Glee coin |
 | Red | Daily#2 | Sing it out now! | Complete any 10 songs | 2 Glee coins |
 | Red | Daily#3 | No one's perfect, so why try? | Achieve 1000 perfect notes in total | 3 Glee coins |
-| Green | last | Take it to the next level | Increase your player level to 18 | 10 Glee coins |
+| Green | ? | Take it to the next level | Increase your player level to 18 | 10 Glee coins |
+| Green | ? | That pain? It's called success | Complete 12 different chapter songs or solo songs on Expert | 10 Glee coins |
+| Green | ? | // | Complete 24 different songs or solo songs on Expert | 10 Glee coins |
+| Green | ? | // | Complete 30 different songs or solo songs on Expert | 10 Glee coins |
+| Green | ? | // | Complete 36 different songs or solo songs on Expert | 10 Glee coins |
+| Green | ? | // | Complete 18 different chapter songs or solo songs on Expert | 10 Glee coins |
 | Purple | ? | Can't win if you don't show up! | Play 20 days total | 5 Glee Coins |
 | Purple | ? | // | Play 30 days total | 10 Glee coins |
 | Purple | ? | // | Play 50 days total | 10 Glee coins |
-| Light Blue | last | Reach for the stars | Earch 260 new stars | 5 Glee Coins |
+| Light Blue | ? | Reach for the stars | Earch 260 new stars | 5 Glee Coins |
+| Light Blue | ? | // | Earn 270 new stars | 5 Glee coins |
+| Light Blue | ? | // | Earn 280 new stars | 5 Glee coins |
+| Light Blue | ? | // | Earn 290 new stars | 5 Glee coins |
+| Light Blue | ? | // | Earn 300 new stars | 5 Glee coins |
+| Light Blue | ? | // | Earn 320 new stars | 5 Glee coins |
+| Light Blue | ? | // | Earn 340 new stars | 5 Glee coins |
+| Light Blue | ? | // | Earn 360 new stars | 5 Glee coins |
+| Light Blue | ? | // | Earn 380 new stars | 5 Glee coins |
+| Light Blue | ? | // | Earn 400 new stars | 5 Glee coins |
 | Pink | ? | Where is everyone? | Unlock 50 common performers | +100 Boost Card |
 | Pink | ? | // | Unlock 60 common performers | +200 Boost Card |
 | Pink | ? | // | Unlock 30 rare performers | +200 Boost Card |
