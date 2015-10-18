@@ -32,7 +32,7 @@ Songs (Live stages / Performances)
 | HP/Stamina | Doesn't exist. You lose a [[performance|Performance]] if you can't get a least 1 [[star|Collectibles, Virtual Currency & Rewards]] ![](http://i.imgur.com/xAdqshc.png?1) at the end. |
 | Miss, Bad, Good, Great, Perfect | [[Miss, Poor, OK, Great, Perfect|Performances]] |
 | Easy, Normal, Hard, Expert | [[Easy, Normal, Hard, Expert|Performances]] |
-| Attributes (Smile, Pure, Cool) | [[Song types|attributes]] (Crazy, Cool, Hot, Deep, Fun, Classic). Performances and Cards may have up to 3 different song types. Each note in the performance may or may not have one of the performance's song types. When a note match one of the card song types, the value of the score for this note increases. |
+| ![](http://i.imgur.com/onW5lpd.png?1) ![](http://i.imgur.com/QSxwDZK.png?1) ![http://i.imgur.com/3YIV6XU.png?1]() ![](http://i.imgur.com/GOPNQW6.png?1) Attributes (Smile, Pure, Cool) | [[Song types|attributes]] (Crazy, Cool, Hot, Deep, Fun, Classic).  ![](http://i.imgur.com/3wwpkzT.png?1) Performances and Cards may have up to 3 different song types. Each note in the performance may or may not have one of the performance's song types. When a note match one of the card song types, the value of the score for this note increases. |
 | Kizuna (or Bond) | Doesn't exist. Your performers get XP at the end of [[performances|Performances]]. |
 | Teams of 9 cards | [[Lineup]] of 5 to 8 cards|Story Cards. [[Lineups|Lineup]] depend on the [[performance|Performance]] and you edit them on the go before [[performing|Performances]]. |
 | B-Sides | There's no explicit "B-side" equivalent, but some extra [[performances|Performances]] can be found under "Events" and "Solo". See below. |
@@ -69,9 +69,9 @@ Game Progress / Menu
 |--------------------: | :------------|
 | XP | Get "Likes" to level up ![](http://i.imgur.com/0N8hZdx.png?1) ([[XP|Story Cards]] word is used for cards) |
 | Rank | Rank/Level. You rank up using "[[Likes|Collectibles, Virtual Currency & Rewards]]" at the end of [[performances|Performances]]. |
-| Friends | Friends. You can't add friends in game, you need to connect your account with Facebook and be friend on Facebook with other Glee Forever players. Friends can give you tickets (= LP) that you can keep up to 2 days! |
-| Present Box | Prizes. Most of your rewards are collected directly, but there is a prize box for rank [[event|Events]] rewards or special promotion codes. You can also get "gifts" from your friends (which doesn't exist in School Idol Festival). |
-| Tasks/Assignments | [[Goals|Goals]] |
+| Friends | Facebook Friends. ![](http://i.imgur.com/8MLEQqC.png?1) You can't add friends in game, you need to connect your account with Facebook and be friend on Facebook with other Glee Forever players. Friends can give you tickets (= LP) that you can keep up to 2 days! |
+| Present Box | Prizes in Inbox ![](http://i.imgur.com/JSVsjJ1.png?1) Most of your rewards are collected directly, but there is a prize box for rank [[event|Events]] rewards or special promotion codes. You can also get "gifts" from your friends (which doesn't exist in School Idol Festival). |
+| Tasks/Assignments | [[Goals|Goals]] ![](http://i.imgur.com/yUGqqGK.png?1) |
 | Home-screen Center | Doesn't exist. All the performers are visible on your home screen. |
 | ![](http://i.imgur.com/iyfqTmE.png?1) Titles | You can show up your favorite character using a [[profile icon|Collectibles, Virtual Currency & Rewards]]. ![](http://i.imgur.com/hG194jg.png?1) |
 | Main story | Will be played automatically before and after the first time you play the "Selectional" performances which unlock chapters (that don't exist in School Idol Festival). Can't be re-watched. |
@@ -83,6 +83,6 @@ Events
 
 | School Idol Festival | Glee Forever |
 |--------------------: | :------------|
-| Token Event | [[Monthly challenge|Events]]. You also collect [[event points|Collectibles, Virtual Currency & Rewards]] in addition to [[event tokens|Collectibles, Virtual Currency & Rewards]] while performing regular [[performances|Performances]]. |
+| Token Event | [[Monthly challenge|Events]] ![](http://i.imgur.com/uAHRKB9.png?1). You also collect [[event points|Collectibles, Virtual Currency & Rewards]] in addition to [[event tokens|Collectibles, Virtual Currency & Rewards]] while performing regular [[performances|Performances]]. |
 | Score Match | Doesn't exist (for now) |
 | Medley Festival | Doesn't exist (for now) |
