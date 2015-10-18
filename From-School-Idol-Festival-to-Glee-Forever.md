@@ -1,6 +1,6 @@
 It's pretty obvious when you play Glee Forever that **klab** used Love Live! School Idol Festival as a base to create this new game, since there are lots of similarities. They learned from their mistakes to make the game more enjoyable, but also adapted it and simplified it for a western-style public.
 
-Imagine LLSIF with automatic idolization, no-limit "boost cards", no-limit friends with no limit, no HP nor kizuna, a shop to buy your favorite cards, and of course, catchy American pop songs. You get Glee Forever!
+Imagine LLSIF with automatic idolization, no-limit "boost cards", unlimited friends, no HP nor kizuna, a shop to buy your favorite cards, and of course, catchy American pop songs. You get Glee Forever!
 
 Basic Vocabulary
 ---
