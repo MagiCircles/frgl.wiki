@@ -20,7 +20,7 @@ Virtual Currency
 | ![](http://i.imgur.com/cLXd7Ve.png?1) 1 Love Gem | = 10 [[Glee Coins|Collectibles, Virtual Currency & Rewards]] ![](http://i.imgur.com/vo49KaV.png?1). Can be used to [[recruit|Recruiting]] cards or refill your tickets but not to succeed a failed [[performance|Performances]]. |
 | ![](http://i.imgur.com/yOeGCG3.png?1) 100 friend points | = 300 [[Story tokens|Collectibles, Virtual Currency & Rewards]] ![](http://i.imgur.com/e0u13Vq.png?1) |
 | ![](http://i.imgur.com/C9HQ585.png?1) G Coins | Don't exist. |
-| ![](http://i.imgur.com/9Jk5C3m.png?1) 1 Blue ticket | = 2 [[Hall passes|Collectibles, Virtual Currency & Rewards]] ![](http://i.imgur.com/I3uJALb.png?1) |
+| ![](http://i.imgur.com/9Jk5C3m.png?1) 1 Blue ticket | = 2 [[Hall passes|Collectibles, Virtual Currency & Rewards]] ![](http://i.imgur.com/I3uJALb.png?1) ![](http://i.imgur.com/XoN06yN.png?1) |
 | ![](http://i.imgur.com/Pdq7ZcX.png?1) 1 Scouting ticket | = 1 [[Premium chance coupon|Collectibles, Virtual Currency & Rewards]] ![](http://i.imgur.com/nVAC7sL.png?1) |
 
 Songs (Live stages / Performances)
@@ -48,10 +48,10 @@ Cards
 |--------------------: | :------------|
 | Normal, Rare, Super Rare, Ultra Rare | [[Common, Rare, Super Rare, Ultra Rare|Story Cards]] |
 | Idolization | [[Stage-up|Story Cards]]. You can't have the same card multiple times, so if you get another copy after you maxed it out, it will transform into an XP card of the same rarity and you will get an extra [[hall pass|Collectibles, Virtual Currency & Rewards]]. Unlike School Idol Festival, there are multiple stage-ups per card (Common = 1 stage, R = 2 stages, SR/UR = 3 stages). |
-| Honor Scouting | [[Recruiting|Recruiting]] |
+| Honor/Regular Scouting | [[Recruiting|Recruiting]] ![](http://i.imgur.com/tvf0Xn5.png?1) ![]() |
 | Special Scouting | For now, there is no special "box" to get specific kind of cards. |
-| Solo Yolo | [[Premium Chance|Recruiting]] |
-| 10+1 Scouting | [[Premium Superpack|Recruiting]]. No free extra card. [[Recruiting|Recruiting]] 10 R+ cards at a time will give you 1 [[hall pass|Collectibles, Virtual Currency & Rewards]] but doesn't guarantee an SR+. |
+| Solo Yolo | [[Premium Chance|Recruiting]] ![](http://i.imgur.com/R0lsBUT.png?1) |
+| 10+1 Scouting | [[Premium Superpack|Recruiting]] ![](http://i.imgur.com/ZPMUIob.png?1) No free extra card. [[Recruiting|Recruiting]] 10 R+ cards at a time will give you 10 [[hall passes|Collectibles, Virtual Currency & Rewards]] but doesn't guarantee an SR+. |
 | Skills | There are 5 kind of skills, some add points to the score, some increase the note accuracy. Read more: [[Skills]].  |
 | Skill level up | The skill value changes automatically when you stage-up a card. The trigger value and the trigger chance doesn't change. |
 | Center Skill | There's no center in line-ups (= teams), so there's no center skills. |
