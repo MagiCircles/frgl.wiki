@@ -35,6 +35,9 @@ List of all available goals
 | ![Reach for the stars](http://i.imgur.com/DeFDHeW.png?1) | ? | Earn 360 new stars | 5 Glee coins |
 | ![Reach for the stars](http://i.imgur.com/DeFDHeW.png?1) | ? | Earn 380 new stars | 5 Glee coins |
 | ![Reach for the stars](http://i.imgur.com/DeFDHeW.png?1) | ? | Earn 400 new stars | 5 Glee coins |
+| ![Reach for the stars](http://i.imgur.com/DeFDHeW.png?1) | ? | Earn 420 new stars | 5 Glee coins |
+| ![Reach for the stars](http://i.imgur.com/DeFDHeW.png?1) | ? | Earn 440 new stars | 5 Glee coins |
+| ![Reach for the stars](http://i.imgur.com/DeFDHeW.png?1) | ? | Earn 460 new stars | 5 Glee coins |
 | Pink / Where is everyone? | ? | Unlock 50 common performers | +100 Boost Card |
 | // | ? | Unlock 60 common performers | +200 Boost Card |
 | // | ? | Unlock 30 rare performers | +200 Boost Card |
@@ -47,7 +50,10 @@ List of all available goals
 | ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png?1) | ? | Boost 40 performers to level 20 or higher | +50 Boost Card |
 | ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png?1) | ? | Boost 100 performers to level 10 or higher | +50 Boost Card |
 | ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png?1) | ? | Boost 110 performers to level 10 or higher | 25 Glee Coins
+| ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png?1) | ? | Boost 50 performers to level 20 or higher | +100 Boost card
+| ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png?1) | ? | Boost 120 performers to level 10 or higher | +100 Boost card
 | ![Time for a make-over!](http://i.imgur.com/GwMicxa.png?1) | ? | Stage-up your performers 30 times | +50 Boost Card |
 | ![Time for a make-over!](http://i.imgur.com/GwMicxa.png?1) | ? | Stage-up your performers 40 times | +50 Boost Card |
 | ![Time for a make-over!](http://i.imgur.com/GwMicxa.png?1) | ? | Stage-up your performers 50 times | 10 Glee coins |
 | ![Time for a make-over!](http://i.imgur.com/GwMicxa.png?1) | ? | Stage-up your performers 60 times | +50 Boost Card |
+| ![Time for a make-over!](http://i.imgur.com/GwMicxa.png?1) | ? | Stage-up your performers 70 times | +50 Boost Card |
