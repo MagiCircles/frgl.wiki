@@ -32,9 +32,9 @@ Songs (Live stages / Performances)
 | Easy, Normal, Hard, Expert | [[Easy, Normal, Hard, Expert|Performances]] |
 | Attributes (Smile, Pure, Cool) | [[Song types|attributes]] (Crazy, Cool, Hot, Deep, Fun, Classic). Performances and Cards may have up to 3 different song types. Each note in the performance may or may not have one of the performance's song types. When a note match one of the card song types, the value of the score for this note increases. |
 | Kizuna (or Bond) | Doesn't exist. Your performers get XP at the end of [[performances|Performances]]. |
-| Teams or 9 cards | [[Lineup]] of 5 to 8 [[cards|Story Cards]]. [[Lineups|Lineup]] depend on the [[performance|Performance]] and you edit them on the go before [[performing|Performances]]. |
+| Teams of 9 cards | [[Lineup]] of 5 to 8 cards|Story Cards. [[Lineups|Lineup]] depend on the [[performance|Performance]] and you edit them on the go before [[performing|Performances]]. |
 | B-Sides | There's no explicit "B-side" equivalent, but some extra [[performances|Performances]] can be found under "Events" and "Solo". See below. |
-| Daily songs | Currently only one song per day rotates everyday. Daily songs can be found under the "Events" tab while browsing [[performances|Performances]]. |
+| Daily songs | Only one rotation for now. Daily songs can be found under the "Events" tab while browsing [[performances|Performances]]. Playing the daily songs can give you special rewards such as [[unlock cards|Story Cards]]. [[Learn more about daily songs|Events]]. |
 | Daily songs with solo idol | Each [[performer|Performers]] has one solo [[performance|Performances]] than can be played when you stage-up the [[performer|Performers]] 4 times or more. |
 | Pop-up idols on skill activation during live stage | The name of the skill appears in the middle of the screen when it's activated, but it's not intrusive at all. |
 
