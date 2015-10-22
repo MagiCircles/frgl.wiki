@@ -39,6 +39,7 @@ List of all available goals
 | ![Reach for the stars](http://i.imgur.com/DeFDHeW.png?1) | ? | Earn 440 new stars | 5 Glee coins |
 | ![Reach for the stars](http://i.imgur.com/DeFDHeW.png?1) | ? | Earn 460 new stars | 5 Glee coins |
 | ![Reach for the stars](http://i.imgur.com/DeFDHeW.png?1) | ? | Earn 480 new stars | 5 Glee coins |
+| ![Reach for the stars](http://i.imgur.com/DeFDHeW.png?1) | ? | Earn 500 new stars | 5 Glee coins |
 | Pink / Where is everyone? | ? | Unlock 50 common performers | +100 Boost Card |
 | // | ? | Unlock 60 common performers | +200 Boost Card |
 | // | ? | Unlock 30 rare performers | +200 Boost Card |
