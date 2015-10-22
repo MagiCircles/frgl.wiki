@@ -58,3 +58,4 @@ List of all available goals
 | ![Time for a make-over!](http://i.imgur.com/GwMicxa.png?1) | ? | Stage-up your performers 50 times | 10 Glee coins |
 | ![Time for a make-over!](http://i.imgur.com/GwMicxa.png?1) | ? | Stage-up your performers 60 times | +50 Boost Card |
 | ![Time for a make-over!](http://i.imgur.com/GwMicxa.png?1) | ? | Stage-up your performers 70 times | +50 Boost Card |
+| ![Time for a make-over!](http://i.imgur.com/GwMicxa.png?1) | ? | Stage-up your performers 80 times | +50 Boost Card |
