@@ -22,6 +22,7 @@ List of all available goals
 | ![That pain? It's called success](http://i.imgur.com/aj9aITW.png?1) | ? | Complete 30 different songs or solo songs on Expert | 10 Glee coins |
 | ![That pain? It's called success](http://i.imgur.com/aj9aITW.png?1) | ? | Complete 36 different songs or solo songs on Expert | 10 Glee coins |
 | ![That pain? It's called success](http://i.imgur.com/aj9aITW.png?1) | ? | Complete 18 different chapter songs or solo songs on Expert | 10 Glee coins |
+| ![That pain? It's called success](http://i.imgur.com/aj9aITW.png?1) | ? | Complete 36 different chapter songs or solo songs on Expert | 10 Glee coins |
 | ![Can't win if you don't show up!](http://i.imgur.com/9JaeGof.png?1) | ? | Play 20 days total | 5 Glee Coins |
 | ![Can't win if you don't show up!](http://i.imgur.com/9JaeGof.png?1) | ? | Play 30 days total | 10 Glee coins |
 | ![Can't win if you don't show up!](http://i.imgur.com/9JaeGof.png?1) | ? | Play 50 days total | 10 Glee coins |
@@ -54,6 +55,7 @@ List of all available goals
 | ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png?1) | ? | Boost 110 performers to level 10 or higher | 25 Glee Coins
 | ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png?1) | ? | Boost 50 performers to level 20 or higher | +100 Boost card
 | ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png?1) | ? | Boost 120 performers to level 10 or higher | +100 Boost card
+| ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png?1) | ? | Boost 130 performers to level 10 or higher | +100 Boost card
 | ![Time for a make-over!](http://i.imgur.com/GwMicxa.png?1) | ? | Stage-up your performers 30 times | +50 Boost Card |
 | ![Time for a make-over!](http://i.imgur.com/GwMicxa.png?1) | ? | Stage-up your performers 40 times | +50 Boost Card |
 | ![Time for a make-over!](http://i.imgur.com/GwMicxa.png?1) | ? | Stage-up your performers 50 times | 10 Glee coins |
