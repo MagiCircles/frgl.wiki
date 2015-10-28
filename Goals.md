@@ -45,6 +45,8 @@ List of all available goals
 | // | ? | Unlock 60 common performers | +200 Boost Card |
 | // | ? | Unlock 30 rare performers | +200 Boost Card |
 | ![Were you born to be super?](http://i.imgur.com/kRAVrg0.png?1) | ? | Unlock 10 super rare performers | +200 Boost Card |
+| Pink/Make better friends | ? | Unlock 40 rare performers | +200 Boost Card |
+| ![Were you born to be super?](http://i.imgur.com/kRAVrg0.png?1) | ? | Unlock 20 super rare performers | +200 Boost Card |
 | ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png?1) | ? | Boost 60 performers to level 10 or higher | +50 Boost Card |
 | ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png?1) | ? | Boost 70 performers to level 10 or higher | +50 Boost Card |
 | ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png?1) | ? | Boost 30 performers to level 20 or higher | 23 Glee Coins |
@@ -62,3 +64,4 @@ List of all available goals
 | ![Time for a make-over!](http://i.imgur.com/GwMicxa.png?1) | ? | Stage-up your performers 60 times | +50 Boost Card |
 | ![Time for a make-over!](http://i.imgur.com/GwMicxa.png?1) | ? | Stage-up your performers 70 times | +50 Boost Card |
 | ![Time for a make-over!](http://i.imgur.com/GwMicxa.png?1) | ? | Stage-up your performers 80 times | +50 Boost Card |
+| ![Time for a make-over!](http://i.imgur.com/GwMicxa.png?1) | ? | Stage-up your performers 90 times | +50 Boost Card |
