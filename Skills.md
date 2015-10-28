@@ -25,28 +25,19 @@ Values of skills depending on rarity / stage-ups
 
 |   | Skill | Unlock | Stage-up 1 | Stage-up 2 |
 |---|-------|--------|------------|------------|
-| ![Over the bar](http://fr.gl/static/img/overthebar.png) | Over the bar | 300 | 450 | 600 |
-| ![Pitch Perfect](http://fr.gl/static/img/pitchperfect.png) | Pitch Perfect | 300 | 450 | 600 |
-| ![Great Timing](http://fr.gl/static/img/greattiming.png) | Great Timing | 300 | 450 | 600 |
-| ![Vocal Run](http://fr.gl/static/img/vocalrun.png) | Vocal Run | 300 | 450 | 600 |
+| ![Over the bar](http://fr.gl/static/img/overthebar.png) ![Pitch Perfect](http://fr.gl/static/img/pitchperfect.png) ![Great Timing](http://fr.gl/static/img/greattiming.png) ![Vocal Run](http://fr.gl/static/img/vocalrun.png)| Over the bar, Pitch Perfect, Great Timing, Vocal Run | 300 | 450 | 600 |
 | ![Extra Effort](http://fr.gl/static/img/extraeffort.png) | Extra Effort | 5 | 6 | 7 |
 
 #### Super Rare
 
 |   | Skill | Unlock | Stage-up 1 | Stage-up 2 | Stage-up 3 |
 |---|-------|--------|------------|------------|------------|
-| ![Over the bar](http://fr.gl/static/img/overthebar.png) | Over the bar | 750 | 900 | 1050 | 1200 |
-| ![Pitch Perfect](http://fr.gl/static/img/pitchperfect.png) | Pitch Perfect | 750 | 900 | 1050 | 1200 |
-| ![Great Timing](http://fr.gl/static/img/greattiming.png) | Great Timing | 750 | 900 | 1050 | 1200 |
-| ![Vocal Run](http://fr.gl/static/img/vocalrun.png) | Vocal Run | 750 | 900 | 1050 | 1200 |
+| ![Over the bar](http://fr.gl/static/img/overthebar.png) ![Pitch Perfect](http://fr.gl/static/img/pitchperfect.png) ![Great Timing](http://fr.gl/static/img/greattiming.png) ![Vocal Run](http://fr.gl/static/img/vocalrun.png)| Over the bar, Pitch Perfect, Great Timing, Vocal Run | 750 | 900 | 1050 | 1200 |
 | ![Extra Effort](http://fr.gl/static/img/extraeffort.png) | Extra Effort | 6 | ? | ? | ? |
 
 #### Ultra Rare
 
 |   | Skill | Unlock | Stage-up 1 | Stage-up 2 | Stage-up 3 |
 |---|-------|--------|------------|------------|------------|
-| ![Over the bar](http://fr.gl/static/img/overthebar.png) | Over the bar | 1350 | 1500 | ? | ? |
-| ![Pitch Perfect](http://fr.gl/static/img/pitchperfect.png) | Pitch Perfect | 1350 | 1500 | ? | ? |
-| ![Great Timing](http://fr.gl/static/img/greattiming.png) | Great Timing | 1350 | 1500 | ? | ? |
-| ![Vocal Run](http://fr.gl/static/img/vocalrun.png) | Vocal Run | 1350 | 1500 | ? | ? |
+| ![Over the bar](http://fr.gl/static/img/overthebar.png) ![Pitch Perfect](http://fr.gl/static/img/pitchperfect.png) ![Great Timing](http://fr.gl/static/img/greattiming.png) ![Vocal Run](http://fr.gl/static/img/vocalrun.png)| Over the bar, Pitch Perfect, Great Timing, Vocal Run | 1350 | 1500 | 1650 | 1800 |
 | ![Extra Effort](http://fr.gl/static/img/extraeffort.png) | Extra Effort | 7 | ? | ? | ? |
