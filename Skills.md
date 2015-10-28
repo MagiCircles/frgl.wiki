@@ -33,11 +33,11 @@ Values of skills depending on rarity / stage-ups
 |   | Skill | Unlock | Stage-up 1 | Stage-up 2 | Stage-up 3 |
 |---|-------|--------|------------|------------|------------|
 | ![Over the bar](http://fr.gl/static/img/overthebar.png) ![Pitch Perfect](http://fr.gl/static/img/pitchperfect.png) ![Great Timing](http://fr.gl/static/img/greattiming.png) ![Vocal Run](http://fr.gl/static/img/vocalrun.png)| Over the bar, Pitch Perfect, Great Timing, Vocal Run | 750 | 900 | 1050 | 1200 |
-| ![Extra Effort](http://fr.gl/static/img/extraeffort.png) | Extra Effort | 6 | ? | ? | ? |
+| ![Extra Effort](http://fr.gl/static/img/extraeffort.png) | Extra Effort | 6 | 7 | 8 | 9 |
 
 #### Ultra Rare
 
 |   | Skill | Unlock | Stage-up 1 | Stage-up 2 | Stage-up 3 |
 |---|-------|--------|------------|------------|------------|
 | ![Over the bar](http://fr.gl/static/img/overthebar.png) ![Pitch Perfect](http://fr.gl/static/img/pitchperfect.png) ![Great Timing](http://fr.gl/static/img/greattiming.png) ![Vocal Run](http://fr.gl/static/img/vocalrun.png)| Over the bar, Pitch Perfect, Great Timing, Vocal Run | 1350 | 1500 | 1650 | 1800 |
-| ![Extra Effort](http://fr.gl/static/img/extraeffort.png) | Extra Effort | 7 | ? | ? | ? |
+| ![Extra Effort](http://fr.gl/static/img/extraeffort.png) | Extra Effort | 7 | 8 | 9 | 10 |
