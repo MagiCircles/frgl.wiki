@@ -58,6 +58,8 @@ List of all available goals
 | ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png?1) | ? | Boost 50 performers to level 20 or higher | +100 Boost card
 | ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png?1) | ? | Boost 120 performers to level 10 or higher | +100 Boost card
 | ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png?1) | ? | Boost 130 performers to level 10 or higher | +100 Boost card
+| Dark Blue / Practice makes perfect | ? | Boost 60 performers to level 20 or higher | +100 Boost card
+| ![A little homework can't hurt](http://i.imgur.com/VmaCIBo.png?1) | ? | Boost 140 performers to level 10 or higher | 25 Glee coins
 | ![Time for a make-over!](http://i.imgur.com/GwMicxa.png?1) | ? | Stage-up your performers 30 times | +50 Boost Card |
 | ![Time for a make-over!](http://i.imgur.com/GwMicxa.png?1) | ? | Stage-up your performers 40 times | +50 Boost Card |
 | ![Time for a make-over!](http://i.imgur.com/GwMicxa.png?1) | ? | Stage-up your performers 50 times | 10 Glee coins |
