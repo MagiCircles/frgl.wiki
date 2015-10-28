@@ -26,6 +26,7 @@ List of all available goals
 | ![Can't win if you don't show up!](http://i.imgur.com/9JaeGof.png?1) | ? | Play 20 days total | 5 ![Glee Coins](http://fr.gl/static/img/glee.png) |
 | ![Can't win if you don't show up!](http://i.imgur.com/9JaeGof.png?1) | ? | Play 30 days total | 10 ![Glee Coins](http://fr.gl/static/img/glee.png) |
 | ![Can't win if you don't show up!](http://i.imgur.com/9JaeGof.png?1) | ? | Play 50 days total | 10 ![Glee Coins](http://fr.gl/static/img/glee.png) |
+| ![Can't win if you don't show up!](http://i.imgur.com/9JaeGof.png?1) | ? | Play 100 days total | 20 ![Glee Coins](http://fr.gl/static/img/glee.png) |
 | ![Reach for the stars](http://i.imgur.com/DeFDHeW.png?1) | ? | Earch 260 new stars | 5 ![Glee Coins](http://fr.gl/static/img/glee.png) |
 | ![Reach for the stars](http://i.imgur.com/DeFDHeW.png?1) | ? | Earn 270 new stars | 5 ![Glee Coins](http://fr.gl/static/img/glee.png) |
 | ![Reach for the stars](http://i.imgur.com/DeFDHeW.png?1) | ? | Earn 280 new stars | 5 ![Glee Coins](http://fr.gl/static/img/glee.png) |
