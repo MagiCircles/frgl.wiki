@@ -47,6 +47,9 @@ List of all available goals
 | ![Reach for the stars](http://i.imgur.com/DeFDHeW.png?1) | ? | Earn 480 new stars | 5 ![Glee Coins](http://fr.gl/static/img/glee.png) |
 | ![Reach for the stars](http://i.imgur.com/DeFDHeW.png?1) | ? | Earn 500 new stars | 5 ![Glee Coins](http://fr.gl/static/img/glee.png) |
 | Pink / How to attract new talent | 1 | Use premium chance to recruit a performer | 5 ![Glee Coins](http://fr.gl/static/img/glee.png) |
+| Pink / Where is everyone? | 2 | Unlock 5 common performers | +50 ![Boost Card](http://fr.gl/static/img/boostC.png) |
+| Pink / Where is everyone? | 3 | Unlock 10 common performers | +50 ![Boost Card](http://fr.gl/static/img/boostC.png) |
+| Pink / Where is everyone? | 4 | Unlock 20 common performers | +50 ![Boost Card](http://fr.gl/static/img/boostC.png) |
 | Pink / Where is everyone? | ? | Unlock 50 common performers | +100 ![Boost Card](http://fr.gl/static/img/boostC.png) |
 | // | ? | Unlock 60 common performers | +200 ![Boost Card](http://fr.gl/static/img/boostC.png) |
 | // | ? | Unlock 30 rare performers | +200 ![Boost Card](http://fr.gl/static/img/boostC.png) |
