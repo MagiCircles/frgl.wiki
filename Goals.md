@@ -16,6 +16,8 @@ List of all available goals
 | Red / Make today a good day | Daily#1 | Complete a daily song on easy or harder | 1 ![Glee Coins](http://fr.gl/static/img/glee.png) |
 | Red / Sing it out now! | Daily#2 | Complete any 10 songs | 2 ![Glee Coins](http://fr.gl/static/img/glee.png) |
 | Red / No one's perfect, so why try? | Daily#3 | Achieve 1000 perfect notes in total | 3 ![Glee Coins](http://fr.gl/static/img/glee.png) |
+| Green / We all need a guide | 1 | Check your goals | 5 ![Glee Coins](http://fr.gl/static/img/glee.png) |
+| Green / A singer has to sing | 2 | Complete 2 different songs or solo songs on easy | +50 ![Boost Card](http://fr.gl/static/img/boostC.png) |
 | Green / Take it to the next level | ? | Increase your player level to 18 | 10 ![Glee Coins](http://fr.gl/static/img/glee.png) |
 | ![That pain? It's called success](http://i.imgur.com/aj9aITW.png?1) | ? | Complete 12 different chapter songs or solo songs on Expert | 10 ![Glee Coins](http://fr.gl/static/img/glee.png) |
 | ![That pain? It's called success](http://i.imgur.com/aj9aITW.png?1) | ? | Complete 24 different songs or solo songs on Expert | 10 ![Glee Coins](http://fr.gl/static/img/glee.png) |
