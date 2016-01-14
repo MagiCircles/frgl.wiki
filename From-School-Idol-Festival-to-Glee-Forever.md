@@ -49,13 +49,13 @@ Cards
 | Normal, Rare, Super Rare, Ultra Rare | [[Common, Rare, Super Rare, Ultra Rare|Story Cards]] |
 | Idolization | [[Stage-up|Story Cards]]. You can't have the same card multiple times, so if you get another copy after you maxed it out, it will transform into an XP card of the same rarity and you will get an extra [[hall pass|Collectibles, Virtual Currency & Rewards]]. Unlike School Idol Festival, there are multiple stage-ups per card (Common = 1 stage, R = 2 stages, SR/UR = 3 stages). |
 | Honor/Regular Scouting | [[Recruiting|Recruiting]] ![](http://i.imgur.com/tvf0Xn5.png?1) ![]() |
-| Special Scouting | For now, there is no special "box" to get specific kind of cards. |
+| Special Scouting | So far, 2 special boxes appeared in the game: 1 to recruit only girls and 1 to recruit only boys. |
 | Solo Yolo | [[Premium Chance|Recruiting]] ![](http://i.imgur.com/R0lsBUT.png?1) |
 | 10+1 Scouting | [[Premium Superpack|Recruiting]] ![](http://i.imgur.com/ZPMUIob.png?1) No free extra card. [[Recruiting|Recruiting]] 10 R+ cards at a time will give you 10 [[hall passes|Collectibles, Virtual Currency & Rewards]] but doesn't guarantee an SR+. |
 | Skills | There are 5 kind of skills, some add points to the score, some increase the note accuracy. Read more: [[Skills]].  |
 | Skill level up | The skill value changes automatically when you stage-up a card. The trigger value and the trigger chance doesn't change. |
 | Center Skill | There's no center in line-ups (= teams), so there's no center skills. |
-| Favorite cards | Fav. You can only have one fav card per [[performer|Performer]]. Fav cards will automatically be in your [[lineups|Lineup]], no matter their efficiency for the current [[performance|Performances]]. |
+| Favorite cards | Fav. You can only have one fav card per [[performer|Performer]]. Fav cards will automatically be in your [[lineups|Lineup]], no matter their efficiency for the current [[performance|Performances]] (so it's not recommended). |
 | Practice | [[Boost cards|Story Cards]]. Since you can only have 1 of each cards, you can use "[[Boost cards|Story Cards]]". You also get a little bit of XP at the end of each [[performance|Performances]]. ![](http://i.imgur.com/VKNaB5f.png?1) |
 | Special Practice | You don't have to explicitly stage-up a card, it stages-up automatically when you get another copy of the card. |
 | Remove/Sell members | Doesn't exist. |
@@ -84,5 +84,5 @@ Events
 | School Idol Festival | Glee Forever |
 |--------------------: | :------------|
 | Token Event | [[Monthly challenge|Events]] ![](http://i.imgur.com/uAHRKB9.png?1). You also collect [[event points|Collectibles, Virtual Currency & Rewards]] in addition to [[event tokens|Collectibles, Virtual Currency & Rewards]] while performing regular [[performances|Performances]]. |
-| Score Match | Doesn't exist (for now) |
+| Score Match | [[Score Match|Events]]. Very similar, except you can see in real time the position (1, 2, 3, 4) of your opponents as well as the difference between your points and the winner's points. |
 | Medley Festival | Doesn't exist (for now) |
