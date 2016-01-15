@@ -8,7 +8,7 @@ Glee Forever! is a free mobile rhythm game featuring the characters and songs fr
 Game Summary
 ---
 
-![Intro](http://www.klab.com/product/glee/images/intro_b_03.png)
+![Intro](http://i.imgur.com/Kg75SV1.png)
 
 * Let the game guide you through an exclusive Glee story featuring the best of Sue's tantrums and award-winning performances by New Directions ♪
  - Play [[songs|Performances]] to collect **[[Stars|Collectibles, Virtual Currency & Rewards]]** to unlock an additional "Selectional" song
@@ -17,7 +17,7 @@ Game Summary
 
 ***
 
-![Performances](http://www.klab.com/product/glee/images/intro_b_01.png)
+![Performances](http://i.imgur.com/qCEERAJ.png)
 
 * Tap along to the beat with over 50 Glee songs like "Don't Stop Believin'" and "Loser Like Me" during **Performances** ♪
  - [[How to perform (or play a song)?|Performances]]
@@ -27,7 +27,7 @@ Game Summary
 
 ***
 
-![Cards](http://www.klab.com/product/glee/images/intro_b_02.png)
+![Cards](http://i.imgur.com/DQIArwO.png)
 
 * Collect familiar faces like [[Rachel|Performances]], [[Blaine|Performances]], and [[Sam|Performances]] to complete character collections and unlock exclusive [solo songs](http://fr.gl/songs/?solo=on) ♪
  - You can get new cards by playing songs or by [[recruiting|Recruiting]] them
