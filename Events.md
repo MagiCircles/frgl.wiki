@@ -1,7 +1,9 @@
 There are various kinds of events:
 
 - [Daily Songs](#daily-song). Play a different song every day!
-- [Monthly Challenges](#monthly-challenge). Compete in an exclusive song against rival players for valuable prizes!
+- [Weekly Challenges](#weekly-challenge). Play as much songs per week as you can to get prizes!
+- [Monthly Challenges](#monthly-challenge). Compete an exclusive song to get an exclusive SR!
+- [Score Match](#score-match). Play 1 song against 3 other players every time and see your ranking in real time!
 
 Daily Song
 ==
@@ -36,6 +38,11 @@ The song cost 3 times the usual price (easy = 3x1 = 3 tickets, normal = 3x2 = 6 
 ![](http://i.imgur.com/E7LwTqE.png)
 
 You have a certain chance to get a specific SR card. The chance is very low, but it's possible!
+
+Weekly Challenge
+==
+
+Compete against other players on how many weekly challenges you've completed in a week. There are various challenges that change frequently. Your reward is decided by your rank on the "all" leaderboard at the end of an event.
 
 Monthly Challenge
 ==
@@ -95,9 +102,23 @@ You want as many of these as you can get! Performing the monthly challenge is th
 | Expert     | 100 | ![Star](http://i.imgur.com/SX0D7hk.png) ![Star](http://i.imgur.com/SX0D7hk.png) | 1200 |
 | Expert     | 100 | ![Star](http://i.imgur.com/SX0D7hk.png) ![Star](http://i.imgur.com/SX0D7hk.png) ![Star](http://i.imgur.com/SX0D7hk.png) | ? |
 
-#### Competition
+##### Competition
 
 Tap the prizes button on the admission screen to see the three ways you’re competing:
+
+- __Completion:__ Collect event points to unlock prizes during the event.
+- __Event rankings:__ Compare your event points to the totals of others. Can you get more than everyone else and win the top prizes at the end of the event?
+- __Score rankings:__ Compare your event song best score with everyone else's. At the end of the event, the highest scoring players win the top prizes.
+
+Score Match
+==
+
+A Score Match song is selected randomly every time.
+
+You compete against 3 other players. The higher your position, the more you get points!
+
+
+##### Competition
 
 - __Completion:__ Collect event points to unlock prizes during the event.
 - __Event rankings:__ Compare your event points to the totals of others. Can you get more than everyone else and win the top prizes at the end of the event?
