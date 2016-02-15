@@ -5,6 +5,12 @@ Setup a new site
 - Edit the `SITE` variable in `settings.py` with the site name
 - Decide the pages available in the site using `web/urls_SITE.py` (replace SITE with the site name)
 - Create the models in `web/models_SITE.py` (replace SITE with the site name)
+- Create the folder `web/static/js/SITE/`, and the javascript files for the pages that require them (example `songs.js` or `cards.js`)
+
+###### Additional views
+
+- Create `web/views_SITE.py`
+
 
 Javascript
 ==
