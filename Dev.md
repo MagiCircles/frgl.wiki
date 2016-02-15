@@ -28,5 +28,5 @@ Javascript
 
 - Model for song must contain `itunes_id` as an integer.
 - Template for song element must have a `song` class and contain a `a[href=#play]` button
-- Call either `loadAlliTunesData` to load all the songs or `loadiTunesData(song, successCallback, errorCallback)` to load a single song.
+- Call either `loadAlliTunesData(successCallback, errorCallback)` to load all the songs or `loadiTunesData(song, successCallback, errorCallback)` to load a single song.
 
