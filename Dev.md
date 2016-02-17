@@ -5,7 +5,24 @@ Setup a new site
 - Edit the `SITE` variable in `settings.py` with the site name
 - Decide the pages available in the site using `web/urls_SITE.py` (replace SITE with the site name)
 - Create the models in `web/models_SITE.py` (replace SITE with the site name)
-- Create the folder `web/static/js/SITE/`, and the javascript files for the pages that require them (example `songs.js` or `cards.js`)
+- Create the folder `web/static/js/SITE/`, the file `main.js` inside it as well as the javascript files for the pages that require them (example `songs.js` or `cards.js`)
+
+#### Models
+
+Models already available for all sites are:
+- UserLink
+
+Models that have to be provided for all sites:
+- UserPreferences (inherits from _UserPreferences)
+- Account (inherits from _Account)
+- Activity (inherits from _Activity)
+
+Optional models (if views are in urls):
+- Card
+- Character
+- OwnedCard
+- Song
+- Event
 
 ###### Additional views
 
