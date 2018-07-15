@@ -7,8 +7,8 @@ Basic Vocabulary
 
 | School Idol Festival | Glee Forever |
 |--------------------: | :------------|
-| Idols | [[Performers|Performers]] |
-| Live Stages | [[Performances|Performances]] |
+| Idols | [[PerformersPerformers]] |
+| Live Stages | [[PerformancesPerformances]] |
 | Members (Cards) | Unlock cards (sometimes called "Performers") |
 
 Virtual Currency
@@ -16,12 +16,12 @@ Virtual Currency
 
 | School Idol Festival | Glee Forever |
 |--------------------: | :------------|
-| LP | [[Tickets|Collectibles, Virtual Currency & Rewards]]. 1 ticket = 15 minutes. Easy = 1, Normal = 2, Hard = 3, Expert = 5 ![](http://i.imgur.com/ef0N4u3.png?1) |
-| ![](http://i.imgur.com/cLXd7Ve.png?1) 1 Love Gem | = 10 [[Glee Coins|Collectibles, Virtual Currency & Rewards]] ![](http://i.imgur.com/vo49KaV.png?1). Can be used to [[recruit|Recruiting]] cards or refill your tickets but not to succeed a failed [[performance|Performances]]. |
-| ![](http://i.imgur.com/yOeGCG3.png?1) 100 friend points | = 300 [[Story tokens|Collectibles, Virtual Currency & Rewards]] ![](http://i.imgur.com/e0u13Vq.png?1) |
+| LP | Tickets ([[Collectibles, Virtual Currency & Rewards]]). 1 ticket = 15 minutes. Easy = 1, Normal = 2, Hard = 3, Expert = 5 ![](http://i.imgur.com/ef0N4u3.png?1) |
+| ![](http://i.imgur.com/cLXd7Ve.png?1) 1 Love Gem | = 10 Glee Coins ([[Collectibles, Virtual Currency & Rewards]] ![](http://i.imgur.com/vo49KaV.png?1). Can be used to recruit ([[Recruiting]]) cards or refill your tickets but not to succeed a failed [[Performances]]. |
+| ![](http://i.imgur.com/yOeGCG3.png?1) 100 friend points | = 300 Story tokens ([[Collectibles, Virtual Currency & Rewards]]) ![](http://i.imgur.com/e0u13Vq.png?1) |
 | ![](http://i.imgur.com/C9HQ585.png?1) G Coins | Don't exist. |
-| ![](http://i.imgur.com/9Jk5C3m.png?1) 1 Blue ticket | = 2 [[Hall passes|Collectibles, Virtual Currency & Rewards]] ![](http://i.imgur.com/I3uJALb.png?1) ![](http://i.imgur.com/XoN06yN.png?1) |
-| ![](http://i.imgur.com/Pdq7ZcX.png?1) 1 Scouting ticket | = 1 [[Premium chance coupon|Collectibles, Virtual Currency & Rewards]] ![](http://i.imgur.com/nVAC7sL.png?1) |
+| ![](http://i.imgur.com/9Jk5C3m.png?1) 1 Blue ticket | = 2 Hall passes ([[Collectibles, Virtual Currency & Rewards]]) ![](http://i.imgur.com/I3uJALb.png?1) ![](http://i.imgur.com/XoN06yN.png?1) |
+| ![](http://i.imgur.com/Pdq7ZcX.png?1) 1 Scouting ticket | = 1 Premium chance coupon ([[Collectibles, Virtual Currency & Rewards]]) ![](http://i.imgur.com/nVAC7sL.png?1) |
 
 Songs (Live stages / Performances)
 ---
@@ -29,15 +29,15 @@ Songs (Live stages / Performances)
 | School Idol Festival | Glee Forever |
 |--------------------: | :------------|
 | Score S/A/B/C | 1, 2 or 3 stars ![](http://i.imgur.com/xAdqshc.png?1) |
-| HP/Stamina | Doesn't exist. You lose a [[performance|Performance]] if you can't get a least 1 [[star|Collectibles, Virtual Currency & Rewards]] ![](http://i.imgur.com/xAdqshc.png?1) at the end. |
-| Miss, Bad, Good, Great, Perfect | [[Miss, Poor, OK, Great, Perfect|Performances]] |
-| Easy, Normal, Hard, Expert | [[Easy, Normal, Hard, Expert|Performances]] |
-| ![](http://i.imgur.com/onW5lpd.png?1) ![](http://i.imgur.com/QSxwDZK.png?1) ![](http://i.imgur.com/3YIV6XU.png?1) ![](http://i.imgur.com/GOPNQW6.png?1) Attributes (Smile, Pure, Cool) | [[Song types|attributes]] (Crazy, Cool, Hot, Deep, Fun, Classic).  ![](http://i.imgur.com/3wwpkzT.png?1) Performances and Cards may have up to 3 different song types. Each note in the performance may or may not have one of the performance's song types. When a note match one of the card song types, the value of the score for this note increases. |
-| Kizuna (or Bond) | Doesn't exist. Your performers get XP at the end of [[performances|Performances]]. |
-| Teams of 9 cards | [[Lineup]] of 5 to 8 cards. Lineups depend on the [[performance|Performance]] and you edit them on the go before [[performing|Performances]]. |
-| B-Sides | There's no explicit "B-side" equivalent, but some extra [[performances|Performances]] can be found under "Events" and "Solo". See below. |
-| Daily songs | Only one rotation for now. Daily songs can be found under the "Events" tab while browsing [[performances|Performances]]. Playing the daily songs can give you special rewards such as [[unlock cards|Story Cards]]. [[Learn more about daily songs|Events]]. |
-| Daily songs with solo idol | Each [[performer|Performers]] has one solo [[performance|Performances]] than can be played when you stage-up the [[performer|Performers]] 4 times or more. |
+| HP/Stamina | Doesn't exist. You lose a [[Performance]] if you can't get a least 1 star ([[Collectibles, Virtual Currency & Rewards]]) ![](http://i.imgur.com/xAdqshc.png?1) at the end. |
+| Miss, Bad, Good, Great, Perfect | Miss, Poor, OK, Great, Perfect ([[Performances]]) |
+| Easy, Normal, Hard, Expert | Easy, Normal, Hard, Expert ([[Performances]]) |
+| ![](http://i.imgur.com/onW5lpd.png?1) ![](http://i.imgur.com/QSxwDZK.png?1) ![](http://i.imgur.com/3YIV6XU.png?1) ![](http://i.imgur.com/GOPNQW6.png?1) Attributes (Smile, Pure, Cool) | Attributes ([[Song types]] (Crazy, Cool, Hot, Deep, Fun, Classic).  ![](http://i.imgur.com/3wwpkzT.png?1) Performances and Cards may have up to 3 different song types. Each note in the performance may or may not have one of the performance's song types. When a note match one of the card song types, the value of the score for this note increases. |
+| Kizuna (or Bond) | Doesn't exist. Your performers get XP at the end of [[Performances]]. |
+| Teams of 9 cards | [[Lineup]] of 5 to 8 cards. Lineups depend on the [[Performance]] and you edit them on the go before performing ([[Performances]]). |
+| B-Sides | There's no explicit "B-side" equivalent, but some extra [[Performances]] can be found under "Events" and "Solo". See below. |
+| Daily songs | Only one rotation for now. Daily songs can be found under the "Events" tab while browsing [[Performances]]. Playing the daily songs can give you special rewards such as unlock cards ([[Story Cards]]).  Learn more about daily songs: [[Events]]. |
+| Daily songs with solo idol | Each performer ([[Performers]]) has one solo performance ([[Performances]]) than can be played when you stage-up the performer ([[Performers]]) 4 times or more. |
 | Pop-up idols on skill activation during live stage | The name of the skill appears in the middle of the screen when it's activated, but it's not intrusive at all. |
 | Trophies | Achievements. |
 
